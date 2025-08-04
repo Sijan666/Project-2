@@ -1,0 +1,501 @@
+/* all common css start here */
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Gabarito", sans-serif;
+}
+
+a{
+    text-decoration: none;
+}
+
+ul,ol{
+    list-style-type: none;
+}
+
+.container{
+    width: 1140px;
+    margin: 0 auto;
+}
+
+/* all common css end here */
+
+/* header part start here */
+
+#headerPart{
+    padding: 25px 0;
+}
+
+.logoMenu{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    width: 25%;
+}
+
+.menu{
+    width: 75%;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.menu ul{
+    display: flex;
+}
+
+
+
+.menu ul li{
+    padding: 0 40px;
+}
+
+.menu ul li a{
+    color: #181818;
+    font-size: 18px;
+    font-weight: 500;
+    transition: .5s;
+}
+
+.menu ul li a:hover{
+    color: #5956E8;
+}
+
+.menu .btn a{
+    padding: 10px 20px;
+    color: white;
+    background: #5956E8;
+    border: 2px solid #5956E8;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 500;
+    transition: .5s;
+}
+
+.menu .btn a:hover{
+    color: #5956E8;
+    background: white;
+}
+
+/* header part end here */
+
+/* banner part start here */
+
+#bannerPart{
+    padding-top: 150px;
+    padding-bottom: 150px;
+    background: #5956E8;
+}
+
+.banner{
+    display: flex;
+    justify-content: space-between;
+}
+
+.bannerText{
+    width: 50%;
+}
+
+.bannerImg{
+    width: 40%;
+}
+
+.bannerText h1{
+    font-size: 65px;
+    font-weight: 700;
+    line-height: 80px;
+    color: white;
+    padding-bottom: 20px;
+}
+
+.bannerText p{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 27px;
+    color: white;
+    padding-bottom: 30px;
+}
+
+.bannerText .bttn a{
+    padding: 10px 20px;
+    color: white;
+    background: #5956E8;
+    border: 2px solid #ffffff;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 500;
+    transition: .5s;
+}
+
+.bannerText .bttn a:hover{
+    background: white;
+    color: #5956E8;
+}
+
+/* banner part end here */
+
+
+/* service part start here */
+
+#servicePart{
+    padding-top: 95px;
+    padding-bottom: 80px;
+}
+
+.serviceText{
+    text-align: center;
+}
+
+.serviceText h3{
+    font-size: 40px;
+    font-weight: 700;
+    color: #181818;
+    padding-bottom: 30px;
+}
+
+.serviceText p{
+    height: 50px;
+    width: 540px;
+    font-size: 16px;
+    font-weight: 400;
+    color: #181818;
+    line-height: 27px;
+    display: inline-block;
+}
+
+
+.serviceItems{
+    padding: 50px;
+}
+
+.lineO{
+    display: flex;
+    margin-top: 20px;
+    justify-content: space-between;
+}
+
+.one{
+    width: 32%;
+    padding: 50px;
+    transition: .3s;
+    border: .5px solid rgba(128, 128, 128, 0.281);
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.one:hover{
+    box-shadow: 0 5px 5px rgba(0, 0, 0, 0.336);
+}
+
+.one h4{
+    font-size: 25px;
+    font-weight: 700;
+    color: #181818;
+    padding: 30px 0;
+}
+
+.one p{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 27px;
+    color: #181818;
+}
+
+
+.lineT{
+    display: flex;
+    margin-top: 20px;
+    justify-content: space-between;
+}
+
+/* service part end here */
+
+/* portfolio part start */
+
+#portfolioPart{
+    padding-bottom: 30px;
+}
+
+.portfolioText{
+    text-align: center;
+}
+
+.portfolioText h3{
+    font-size: 40px;
+    font-weight: 700;
+    color: #181818;
+    padding-bottom: 30px;
+}
+
+.portfolioText p{
+    height: 50px;
+    width: 540px;
+    font-size: 16px;
+    font-weight: 400;
+    color: #181818;
+    line-height: 27px;
+    display: inline-block;
+    padding-bottom: 30px;
+}
+
+.portfolioImg{
+    padding: 0 20px;
+}
+
+.firsT{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.ek{
+    width: 23%;
+}
+
+.seC{
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+/* portfolio part end */
+
+/* team part start */
+
+#memberPart{
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.teamText{
+    text-align: center;
+}
+
+.teamText h3{
+    font-size: 40px;
+    font-weight: 700;
+    color: #181818;
+    padding-bottom: 30px;
+}
+
+.teamText p{
+    height: 50px;
+    width: 540px;
+    font-size: 16px;
+    font-weight: 400;
+    color: #181818;
+    line-height: 27px;
+    display: inline-block;
+    padding-bottom: 30px;
+}
+
+.membeR{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.ekT{
+    padding-top: 20px;
+    width: 32%;
+}
+
+/* team part end */
+
+/* review part start */
+
+#reviewPart{
+    padding-top: 50px;
+    padding-bottom: 30px;
+}
+
+
+
+.reviewHead h3{
+    width: 50%;
+    font-size: 40px;
+    font-weight: 700;
+    color: #181818;
+    padding-bottom: 20px;
+}
+
+.reviewHead p{
+    height: 50px;
+    width: 540px;
+    font-size: 16px;
+    font-weight: 400;
+    color: #181818;
+    line-height: 27px;
+    display: inline-block;
+    padding-bottom: 30px;
+}
+
+.revieW{
+    display: flex;
+    margin-top: 20px;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.personOne{
+    width: 32%;
+    padding: 50px;
+    transition: .3s;
+    border: .5px solid rgba(128, 128, 128, 0.281);
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.personOne img{
+    padding-bottom: 20px;
+}
+
+.personOne h4{
+    font-size: 25px;
+    font-weight: 700;
+    color: #181818;
+}
+
+.personOne h6{
+    font-size: 20px;
+    font-weight: 700;
+    color: #181818;
+    padding: 5px 0;
+}
+
+.personOne p{
+    height: 50px;
+    width: 220px;
+    font-size: 15px;
+    font-weight: 400;
+    color: #181818;
+    line-height: 27px;
+    display: block;
+    padding-bottom: 30px;
+}
+
+/* review part end */
+
+/* news part start */
+
+#newsPart{
+    padding-top: 40px;
+    padding-bottom: 50px;
+}
+
+.newsText{
+    text-align: center;
+}
+
+.newsText h3{
+    font-size: 40px;
+    font-weight: 700;
+    color: #181818;
+    padding-bottom: 20px;
+}
+
+.newsText p{
+    height: 50px;
+    width: 540px;
+    font-size: 16px;
+    font-weight: 400;
+    color: #181818;
+    line-height: 27px;
+    display: inline-block;
+    padding-bottom: 30px;
+}
+
+.newS{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+
+}
+
+.nOne{
+    width: 33%;
+    padding: 20px;
+    transition: .3s;
+    border: .5px solid rgba(128, 128, 128, 0.281);
+    border-radius: 5px;
+    box-sizing: border-box; 
+}
+
+.nOne img{
+    padding-bottom: 10px;
+}
+
+.nOne h4{
+    width: 200px;
+    font-size: 20px;
+    font-weight: 600;
+    color: #181818;
+    padding-bottom: 20px;
+}
+
+.nOne p{
+    width: 300px;
+    font-size: 16px;
+    font-weight: 400;
+    color: #181818;
+    line-height: 27px;
+    padding-bottom: 20px;
+}
+
+/* news part end */
+
+/* footer part start */
+
+#fotterPart{
+    padding-top: 80px;
+    padding-bottom: 50px;
+    background: #5956e818;
+}
+
+.footerPart{
+    display: flex;
+    justify-content: space-between;
+}
+
+.logoTextLink{
+    width: 25%;
+}
+
+.logoP{
+    padding-bottom: 10px;
+}
+
+.textP{
+    font-size: 16px;
+    font-weight: 400;
+    color: #5D5D5D;
+    line-height: 27px;
+    padding-bottom: 20px;
+}
+
+.linkP a{
+    font-size: 40px;
+    color: #0866FF;
+}
+
+.company h4{
+    font-size: 25px;
+    font-weight: 500;
+    color: #181818;
+    padding: 30px 0;
+}
+
+.company ul li a{
+    color: #5D5D5D;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 40px;
+}
+
+
+/* footer part end */
